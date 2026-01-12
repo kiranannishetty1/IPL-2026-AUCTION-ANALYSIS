@@ -1,0 +1,85 @@
+🏏 IPL 2026 Auction Analysis
+📌 Project Overview
+
+This project analyzes the IPL 2026 Auction using real auction data to understand team spending behavior, player demand, and auction efficiency.
+The analysis is built end-to-end using Excel as the data source, SQL for analysis, and dashboards for visualization.
+
+🎯 Objectives
+
+Analyze team-wise spending patterns
+
+Compare Indian vs Overseas player demand
+
+Understand role-wise player distribution
+
+Identify top buys and high-value players
+
+Measure auction success rate by team
+
+🗄️ Dataset
+
+Source: IPL Auction 2026 data
+
+Format: Excel (data/IPL.xlsx)
+
+Key Fields:
+
+Team
+
+Player
+
+Country
+
+Role (Batsman, Bowler, All-Rounder, WK)
+
+Base Price
+
+Final Price
+
+Buy Type
+
+🛠️ Tools & Technologies
+
+Excel – Raw data source
+
+SQL (MySQL/PostgreSQL) – Data analysis & aggregation
+
+Power BI / Tableau – Dashboard & visuals
+
+GitHub – Version control & project hosting
+
+📊 Key Insights
+
+Over 98% of the total auction purse was utilized
+
+All-rounders were the most demanded player category
+
+Indian players formed the majority of total buys
+
+A few teams dominated high-value purchases
+
+Overseas players accounted for a significant share of total spend
+
+📂 Repository Structure
+IPL-2026-AUCTION-ANALYSIS/
+│
+├── data/
+│   └── IPL.xlsx
+│
+├── sql/
+│   └── auction_analysis_queries.sql
+│
+├── visuals/
+│   └── IPL2026_AUCTION_ANALYSIS.pdf
+│
+└── README.md
+
+✅ Conclusion
+
+This project demonstrates end-to-end data analysis skills, starting from raw data to SQL-driven insights and business-ready visuals.
+It reflects real-world analytical thinking suitable for Data Analyst / BI roles.
+
+👤 Author
+
+Kiran Kumar Annishetty
+BI Analyst | SQL | Excel | Power BI
